@@ -1,1 +1,1 @@
-welcome Takor to landmark DevOps
+welcome Takor to landmark DevOps class 42
